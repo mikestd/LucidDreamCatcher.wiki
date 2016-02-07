@@ -1,0 +1,1 @@
+My source was stolen. I provide the [link](https://play.google.com/store/apps/details?id=com.mikestudio.luciddreamcatcher&hl=ru) to the app from GP. I created the full version of this project (LucidDreamCatcherFull) and added new features.
